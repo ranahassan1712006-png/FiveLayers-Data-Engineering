@@ -1,0 +1,115 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="nuxIdvBTE39LVMbCPZdM">
+    <mxGraphModel dx="1793" dy="989" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Aybip7oHOogrPHKOx52E-116" edge="1" parent="1" source="Aybip7oHOogrPHKOx52E-133" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Aybip7oHOogrPHKOx52E-136" value="cached DataFrames">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-117" edge="1" parent="1" source="Aybip7oHOogrPHKOx52E-129" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Aybip7oHOogrPHKOx52E-131" value="Gold tables">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-118" edge="1" parent="1" source="Aybip7oHOogrPHKOx52E-123" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Aybip7oHOogrPHKOx52E-127" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-119" edge="1" parent="1" source="Aybip7oHOogrPHKOx52E-124" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;dashed=1;strokeColor=#d6b656;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Aybip7oHOogrPHKOx52E-127" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-120" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=16;" value="&lt;b&gt;Why Aren&#39;t They Working? - Labor Market Intelligence Platform&lt;/b&gt;&lt;br&gt;Layered Lakehouse + Analytical Application Architecture" vertex="1">
+          <mxGeometry height="40" width="1300" x="150" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-121" parent="1" style="swimlane;startSize=30;fillColor=#f5f5f5;strokeColor=#666666;html=1;fontStyle=1;" value="1. Sources Layer" vertex="1">
+          <mxGeometry height="130" width="1000" x="150" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-122" parent="Aybip7oHOogrPHKOx52E-121" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;" value="AI Jobs CSV" vertex="1">
+          <mxGeometry height="60" width="200" x="260" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-123" parent="Aybip7oHOogrPHKOx52E-121" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;" value="Real Talent Survey" vertex="1">
+          <mxGeometry height="60" width="200" x="490" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-124" parent="Aybip7oHOogrPHKOx52E-121" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Synthetic Talent Cohort" vertex="1">
+          <mxGeometry height="60" width="220" x="720" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-125" parent="Aybip7oHOogrPHKOx52E-121" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;" value="ArabJobs CSV" vertex="1">
+          <mxGeometry height="60" width="200" x="30" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-126" parent="1" style="swimlane;startSize=30;fillColor=#dae8fc;strokeColor=#6c8ebf;html=1;fontStyle=1;" value="2. Data Engineering / Lakehouse Layer (Databricks / PySpark)" vertex="1">
+          <mxGeometry height="180" width="1000" x="150" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-127" parent="Aybip7oHOogrPHKOx52E-126" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;" value="&lt;b&gt;Bronze&lt;/b&gt;&lt;br&gt;Raw ingestion of all sources" vertex="1">
+          <mxGeometry height="90" width="280" x="30" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-128" parent="Aybip7oHOogrPHKOx52E-126" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;" value="&lt;b&gt;Silver&lt;/b&gt;&lt;br&gt;Cleaning, deduplication, role and skill normalization, cohort isolation" vertex="1">
+          <mxGeometry height="90" width="280" x="360" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-129" parent="Aybip7oHOogrPHKOx52E-126" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=12;fillColor=#ffffff;" value="&lt;b&gt;Gold&lt;/b&gt;&lt;br&gt;10-table Star Schema&lt;br&gt;CSV export to ./data/" vertex="1">
+          <mxGeometry height="110" width="280" x="690" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-130" parent="1" style="swimlane;startSize=30;fillColor=#e1d5e7;strokeColor=#9673a6;html=1;fontStyle=1;" value="3. Application and Governance Layer (Python / Streamlit / Pandas)" vertex="1">
+          <mxGeometry height="180" width="1000" x="150" y="800" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-131" parent="Aybip7oHOogrPHKOx52E-130" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;" value="&lt;b&gt;Cached Data Loader&lt;/b&gt;&lt;br&gt;@st.cache_data" vertex="1">
+          <mxGeometry height="90" width="200" x="30" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-132" parent="Aybip7oHOogrPHKOx52E-130" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;" value="&lt;b&gt;Dimension Key Joins&lt;/b&gt;&lt;br&gt;Star schema resolution" vertex="1">
+          <mxGeometry height="90" width="200" x="260" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-133" parent="Aybip7oHOogrPHKOx52E-130" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;" value="&lt;b&gt;Grain-Safe Aggregation&lt;/b&gt;&lt;br&gt;Weighted readiness" vertex="1">
+          <mxGeometry height="90" width="200" x="490" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-134" parent="Aybip7oHOogrPHKOx52E-130" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="&lt;b&gt;Governance Rules&lt;/b&gt;&lt;br&gt;No salary KPIs, NULL to N/A, isolated cohorts" vertex="1">
+          <mxGeometry height="90" width="240" x="720" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-135" parent="1" style="swimlane;startSize=30;fillColor=#d5e8d4;strokeColor=#82b366;html=1;fontStyle=1;" value="4. Presentation Layer (Streamlit + Plotly)" vertex="1">
+          <mxGeometry height="180" width="1000" x="150" y="1010" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-136" parent="Aybip7oHOogrPHKOx52E-135" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;" value="Job Market Overview" vertex="1">
+          <mxGeometry height="90" width="170" x="20" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-137" parent="Aybip7oHOogrPHKOx52E-135" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;" value="Most In-Demand Skills" vertex="1">
+          <mxGeometry height="90" width="170" x="205" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-138" parent="Aybip7oHOogrPHKOx52E-135" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;" value="Skills by Job Role" vertex="1">
+          <mxGeometry height="90" width="170" x="390" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-139" parent="Aybip7oHOogrPHKOx52E-135" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;" value="Talent and Skill Gap" vertex="1">
+          <mxGeometry height="90" width="170" x="575" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-140" parent="Aybip7oHOogrPHKOx52E-135" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;" value="Data Quality" vertex="1">
+          <mxGeometry height="90" width="200" x="760" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-141" parent="1" style="whiteSpace=wrap;html=1;align=left;verticalAlign=top;spacingLeft=10;spacingTop=10;fillColor=#fff2cc;strokeColor=#d6b656;dashed=1;" value="&lt;b&gt;Cross-cutting Constraints&lt;/b&gt;&lt;br&gt;&lt;br&gt;- Salary data excluded from all KPIs&lt;br&gt;- NULL values displayed as N/A&lt;br&gt;- Readiness scores weighted&lt;br&gt;- Synthetic cohort isolated from real survey metrics&lt;br&gt;- Aggregations respect table grain" vertex="1">
+          <mxGeometry height="400" width="260" x="1190" y="580" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-142" edge="1" parent="1" source="Aybip7oHOogrPHKOx52E-125" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Aybip7oHOogrPHKOx52E-127" value="raw files">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-143" edge="1" parent="1" source="Aybip7oHOogrPHKOx52E-122" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Aybip7oHOogrPHKOx52E-127" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-144" edge="1" parent="1" source="Aybip7oHOogrPHKOx52E-127" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Aybip7oHOogrPHKOx52E-128" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-145" edge="1" parent="1" source="Aybip7oHOogrPHKOx52E-128" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Aybip7oHOogrPHKOx52E-129" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-146" edge="1" parent="1" source="Aybip7oHOogrPHKOx52E-131" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Aybip7oHOogrPHKOx52E-132" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-147" edge="1" parent="1" source="Aybip7oHOogrPHKOx52E-132" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Aybip7oHOogrPHKOx52E-133" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-148" edge="1" parent="1" source="Aybip7oHOogrPHKOx52E-134" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;dashed=1;strokeColor=#b85450;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Aybip7oHOogrPHKOx52E-133" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-149" edge="1" parent="1" source="Aybip7oHOogrPHKOx52E-133" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Aybip7oHOogrPHKOx52E-139" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-150" edge="1" parent="1" source="Aybip7oHOogrPHKOx52E-141" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=none;dashed=1;strokeColor=#d6b656;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Aybip7oHOogrPHKOx52E-135" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

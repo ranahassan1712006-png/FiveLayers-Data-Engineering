@@ -1,0 +1,118 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="nuxIdvBTE39LVMbCPZdM">
+    <mxGraphModel dx="1089" dy="806" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Aybip7oHOogrPHKOx52E-331" edge="1" parent="1" source="Aybip7oHOogrPHKOx52E-314" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;" target="Aybip7oHOogrPHKOx52E-317">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-334" edge="1" parent="1" source="Aybip7oHOogrPHKOx52E-316" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;" target="Aybip7oHOogrPHKOx52E-317">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-329" edge="1" parent="1" source="Aybip7oHOogrPHKOx52E-313" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;" target="Aybip7oHOogrPHKOx52E-317" value="Yes">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-337" edge="1" parent="1" source="Aybip7oHOogrPHKOx52E-318" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;dashed=1;" target="Aybip7oHOogrPHKOx52E-305" value="Yes (update filters)">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-335" edge="1" parent="1" source="Aybip7oHOogrPHKOx52E-312" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;" target="Aybip7oHOogrPHKOx52E-317">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-304" parent="1" style="ellipse;fillColor=#000000;strokeColor=#000000;html=1;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="210" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-305" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Select Streamlit Page (1 to 5) &amp;amp; Apply Filters (Market, Role, Source, Cohort)" vertex="1">
+          <mxGeometry height="60" width="140" x="390" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-306" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Filtered dataset empty?" vertex="1">
+          <mxGeometry height="80" width="140" x="570" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-307" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="Display &amp;quot;No data for the selected filters&amp;quot; warning" vertex="1">
+          <mxGeometry height="60" width="140" x="750" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-308" parent="1" style="ellipse;html=1;fillColor=#000000;strokeColor=#000000;shape=doubleEllipse;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="795" y="615" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-309" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Branch by page / rule" vertex="1">
+          <mxGeometry height="80" width="140" x="570" y="590" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-310" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Role Skills: check role in covered skill roles (14/17)" vertex="1">
+          <mxGeometry height="60" width="140" x="210" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-311" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Talent &amp;amp; Gap: isolate Real or Synthetic cohort" vertex="1">
+          <mxGeometry height="60" width="140" x="390" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-312" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Overview/Skills: aggregate independent job counts or distinct role totals once per role" vertex="1">
+          <mxGeometry height="60" width="140" x="570" y="720" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-313" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Role covered?" vertex="1">
+          <mxGeometry height="80" width="140" x="210" y="840" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-314" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" value="Display &amp;quot;Skill data unavailable&amp;quot; notice" vertex="1">
+          <mxGeometry height="60" width="140" x="210" y="960" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-315" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Talent-weighted readiness computed per cohort" vertex="1">
+          <mxGeometry height="60" width="140" x="390" y="840" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-339" edge="1" parent="1" source="Aybip7oHOogrPHKOx52E-316" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="Aybip7oHOogrPHKOx52E-317" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-316" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="Keep NULL skill_gap_pct as N/A (not 0)" vertex="1">
+          <mxGeometry height="60" width="140" x="390" y="960" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-317" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="Render Plotly charts, KPI cards, and tables" vertex="1">
+          <mxGeometry height="60" width="140" x="390" y="1080" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-318" parent="1" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="Update filters?" vertex="1">
+          <mxGeometry height="80" width="140" x="570" y="1070" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-319" parent="1" style="ellipse;html=1;fillColor=#000000;strokeColor=#000000;shape=doubleEllipse;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="795" y="1095" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-320" edge="1" parent="1" source="Aybip7oHOogrPHKOx52E-304" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;" target="Aybip7oHOogrPHKOx52E-305">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-321" edge="1" parent="1" source="Aybip7oHOogrPHKOx52E-305" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;" target="Aybip7oHOogrPHKOx52E-306">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-322" edge="1" parent="1" source="Aybip7oHOogrPHKOx52E-306" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;" target="Aybip7oHOogrPHKOx52E-307" value="Empty">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-323" edge="1" parent="1" source="Aybip7oHOogrPHKOx52E-307" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;" target="Aybip7oHOogrPHKOx52E-308">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-324" edge="1" parent="1" source="Aybip7oHOogrPHKOx52E-306" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;" target="Aybip7oHOogrPHKOx52E-309" value="Not empty">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-325" edge="1" parent="1" source="Aybip7oHOogrPHKOx52E-309" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;" target="Aybip7oHOogrPHKOx52E-310" value="Role Skills">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-326" edge="1" parent="1" source="Aybip7oHOogrPHKOx52E-309" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;" target="Aybip7oHOogrPHKOx52E-311" value="Talent &amp;amp; Gap">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-327" edge="1" parent="1" source="Aybip7oHOogrPHKOx52E-309" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;" target="Aybip7oHOogrPHKOx52E-312" value="Overview/Skills">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-328" edge="1" parent="1" source="Aybip7oHOogrPHKOx52E-310" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;" target="Aybip7oHOogrPHKOx52E-313">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-330" edge="1" parent="1" source="Aybip7oHOogrPHKOx52E-313" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;" target="Aybip7oHOogrPHKOx52E-314" value="No">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-332" edge="1" parent="1" source="Aybip7oHOogrPHKOx52E-311" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;" target="Aybip7oHOogrPHKOx52E-315">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-333" edge="1" parent="1" source="Aybip7oHOogrPHKOx52E-315" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;" target="Aybip7oHOogrPHKOx52E-316">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-336" edge="1" parent="1" source="Aybip7oHOogrPHKOx52E-317" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;" target="Aybip7oHOogrPHKOx52E-318">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Aybip7oHOogrPHKOx52E-338" edge="1" parent="1" source="Aybip7oHOogrPHKOx52E-318" style="edgeStyle=orthogonalEdgeStyle;rounded=1;html=1;endArrow=classic;" target="Aybip7oHOogrPHKOx52E-319" value="No">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
