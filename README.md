@@ -60,14 +60,6 @@ pip install -r requirements.txt
 streamlit run app.py
 ```
 
-## Known limitations
-- Real survey n = 53 (64% from Dakahlia); synthetic data (n = 1000) is test data only.
-- Skill data exists for 6 of 17 roles; roles without it are shown as unavailable, not zero.
-- Backend, Frontend, Network and QA roles have students but no job postings in the source classification.
-- Engineering (804 postings) mixes AI-engineering and civil/mechanical ads.
-- The ADLS Gen2 account is not yet connected to Databricks; data is stored in Unity Catalog managed storage (see `docs/pipeline.md`).
-- The dashboard CSVs are exported from the star schema manually.
-
 ## Team
 Maryam Owf (Data Collection and Research) · Rana Ezzat (Data Ingestion and Orchestration) ·
 Menna Amr (Big Data Processing) · Yasmeen Yasser (Database and Infrastructure) ·
