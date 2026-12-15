@@ -1,0 +1,50 @@
+resources:
+  jobs:
+    labor_market_pipeline:
+      name: labor_market_pipeline
+      description: "End-to-end pipeline: raw ingestion → processing (silver/gold) →
+        gold publish → star schema"
+      trigger:
+        pause_status: UNPAUSED
+        file_arrival:
+          url: /Volumes/dbw_labor_market/labor_market/raw_files/landing/
+      tasks:
+        - task_key: ingest_raw
+          notebook_task:
+            notebook_path: /Workspace/Users/rh30601221202021@depi.eui.edu.eg/Pipeline/01_ingest_raw
+            base_parameters:
+              run_id: "{{job.run_id}}"
+            source: WORKSPACE
+          min_retry_interval_millis: 900000
+          disable_auto_optimization: true
+        - task_key: processing
+          depends_on:
+            - task_key: ingest_raw
+          notebook_task:
+            notebook_path: /Workspace/Users/rh30601221202021@depi.eui.edu.eg/Pipeline/Processing
+            source: WORKSPACE
+          max_retries: 1
+          min_retry_interval_millis: 0
+          disable_auto_optimization: true
+          timeout_seconds: 3600
+          environment_key: Default
+        - task_key: publish_gold
+          depends_on:
+            - task_key: processing
+          notebook_task:
+            notebook_path: /Workspace/Users/rh30601221202021@depi.eui.edu.eg/Pipeline/Gold_Ingestion
+            source: WORKSPACE
+        - task_key: star_schema
+          depends_on:
+            - task_key: publish_gold
+          notebook_task:
+            notebook_path: /Workspace/Users/rh30601221202021@depi.eui.edu.eg/Pipeline/Star
+              schema
+            source: WORKSPACE
+      queue:
+        enabled: true
+      environments:
+        - environment_key: Default
+          spec:
+            environment_version: "6"
+      performance_target: PERFORMANCE_OPTIMIZED
